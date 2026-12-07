@@ -23,10 +23,7 @@ I am learning Front-End Development and building websites.
 
 ## Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
+HTML5, CSS3, JavaScript, Bootstrap
 
 ## Features
 
@@ -42,3 +39,7 @@ https://sandip9168.github.io/sandip-portfolio/
 ## Author
 
 Sandip
+## Contact
+
+- GitHub: https://github.com/sandip9168
+- Portfolio: https://sandip9168.github.io/sandip-portfolio/
