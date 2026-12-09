@@ -8,6 +8,10 @@ I am learning Front-End Development and building responsive websites using moder
 
 [View My Portfolio](https://sandip9168.github.io/sandip-portfolio/)
 
+## 📸 Portfolio Preview
+
+![My Portfolio](images/portfolio-preview.png)
+
 ## 👨‍💻 About Me
 
 Hello! I'm Sandip. I am learning Front-End Development and improving my skills by building practical projects.
