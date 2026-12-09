@@ -1,45 +1,54 @@
+# Sandip | Front-End Developer Portfolio
 
-# Sandip - Front-End Developer Portfolio
+Welcome to my personal portfolio website! 🚀
 
-Welcome to my personal portfolio website!
+I am learning Front-End Development and building responsive websites using modern web technologies.
 
-## About Me
+## 🌐 Live Demo
 
-Hello! I'm Sandip.
-I am learning Front-End Development and building websites.
+[View My Portfolio](https://sandip9168.github.io/sandip-portfolio/)
 
-## My Skills
+## 👨‍💻 About Me
+
+Hello! I'm Sandip. I am learning Front-End Development and improving my skills by building practical projects.
+
+My goal is to become a professional Front-End Developer.
+
+## 🛠️ Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- Responsive Web Design
+- Git & GitHub
+
+## 📂 My Projects
+
+1. Portfolio Website
+2. JavaScript Calculator
+3. Landing Page
+
+## ✨ Features
+
+- Responsive design
+- Clean and simple layout
+- Skills section
+- Projects section
+- Contact section
+- Mobile-friendly design
+
+## 💻 Technologies Used
 
 - HTML
 - CSS
 - JavaScript
 - Bootstrap
 
-## My Projects
+## 🔗 GitHub
 
-1. Portfolio Website
-2. JavaScript Calculator
-3. Landing Page
+[Visit My GitHub Profile](https://github.com/sandip9168)
 
-## Technologies Used
+---
 
-HTML5, CSS3, JavaScript, Bootstrap
-
-## Features
-
-- Responsive Design
-- Skills Section
-- Projects Section
-- Contact Form
-
-## Live Website
-
-https://sandip9168.github.io/sandip-portfolio/
-
-## Author
-
-Sandip
-## Contact
-
-- GitHub: https://github.com/sandip9168
-- Portfolio: https://sandip9168.github.io/sandip-portfolio/
+⭐ Thank you for visiting my portfolio!
