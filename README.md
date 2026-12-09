@@ -27,11 +27,17 @@ My goal is to become a professional Front-End Developer.
 - Responsive Web Design
 - Git & GitHub
 
-## 📂 My Projects
+📂 My Projects
 
-1. Portfolio Website
-2. JavaScript Calculator
-3. Landing Page
+1. Personal Portfolio Website
+
+Description: My personal Front-End Developer portfolio.
+
+Technologies: HTML, CSS, JavaScript, Bootstrap.
+
+Live Demo: View Portfolio
+
+GitHub: View Source Code
 
 ## ✨ Features
 
